@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "full-csv",
   "source": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
-  "retrieved_at": "2026-11-09T11:47:55.977271+00:00",
+  "retrieved_at": "2026-11-16T11:42:31.325451+00:00",
   "source_sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6",
   "records": [
     {

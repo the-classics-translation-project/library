@@ -1,5 +1,8 @@
 # Translation through the local ChatGPT relay
 
+**Retired on 2026-12-13.** The instructions below document past runs and
+archive formats. Do not start the relay or wait for new results.
+
 New v2 translation Issues may return the
 [unified version 2 ZIP](unified-translation-zip.md). A direct local package can
 request the same format with `relay-package --unified-return`; older exact

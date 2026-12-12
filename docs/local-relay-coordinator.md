@@ -1,5 +1,8 @@
 # Local relay coordinator
 
+**Retired transport as of 2026-12-13.** The coordinator schedule is paused.
+Keep existing attempts for reference and recovery. Do not send new ZIPs.
+
 This opt-in command group joins existing project ZIP adapters to the separately
 installed ChatGPT relay. It creates no scheduler, calls no model API, performs no
 browser actions and never writes the relay SQLite queue. The source-preparation

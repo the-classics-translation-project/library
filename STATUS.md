@@ -1,8 +1,29 @@
 # Status — version 0.1.0
 
-Last updated: **2026-10-30** (verification of the v2 Issue pilot and forward-looking
-provenance fix; the Mac's latest private execution state is not asserted). This file describes
-observed state, not a claim that the software or literary workflows are finished.
+## Project paused on 2026-12-13
+
+The owner has retired `chatgpt-relay`. Both Codex schedules were already
+paused. The Mac's separate source worker was idle and has been disabled
+and unloaded. Its settings, source files and private records are retained.
+All six Classics relay jobs were complete. No ZIP needs to be resent.
+
+The GitHub catalogue refresh, Issue intake and Pages deployment workflows
+are paused. Validation is the last workflow to pause after checking this
+change. The existing site stays in place. The repository disables
+automatic model submission, draft publishing and routine Dependabot
+version updates. See the [automation roadmap](docs/automation-roadmap.md)
+for verification and restart considerations. Earlier rollout notes below
+describe the state at their respective dates.
+
+Project validation, 41 focused offline tests and the diff check passed.
+Both policy readers reported disabled. The Mac and GitHub schedules must
+be managed separately from these files.
+
+[Issue #37](https://github.com/the-classics-translation-project/library/issues/37)
+was delivered on a timer on October 30. The Japanese chapter IV draft
+and [receipt](translation-results/issue-37.json) reached GitHub in
+[`1a6a904`](https://github.com/the-classics-translation-project/library/commit/1a6a9041013b0f864df9075cb2b95e36e63f1301)
+on October 31 JST. Chapters II–IV remain drafts. No reader release was approved.
 
 ## First follow-up Issue queued for bounded standing-policy trial — 2026-10-30
 

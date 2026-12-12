@@ -1,5 +1,11 @@
 # Instructions for agents
 
+**Project paused on 2026-12-13.** The owner retired `chatgpt-relay`. Keep
+its archives for recovery. Do not queue new work, resend packages or restart
+schedules based on the historical instructions below. Automatic model
+submission and public draft distribution are disabled. See the
+[current handoff](docs/automation-roadmap.md) before resuming project work.
+
 This is an informal, owner-directed literary project. Keep its workflow usable
 through interactive ChatGPT/Codex sessions; do not require a model API or impose a
 mandatory editing/Issue process on the owner.
@@ -18,8 +24,8 @@ attempt and transport identities separate. Read the current
 before delivery. When enabled with the owner's explicit approval, it must
 limit works, targets, task types, model and submission counts. Stopped or
 uncertain attempts require deliberate recovery, never automatic resend.
-The owner's standing public-Git
-approval for validated imported **draft guides and translations** is recorded in
+The suspended public-Git policy for validated imported
+**draft guides and translations** is recorded in
 `draft-distribution.json` and [automatic draft distribution](docs/automatic-draft-distribution.md);
 anything outside that scope needs separate approval. Safe completed-result
 reconciliation may recover a prior transport hold only when the same authorized
@@ -53,8 +59,8 @@ expose unapproved drafts in public Pages.
 For the proposed three relay task types (work analysis, target-language guide and translation), read [the relay task model](docs/relay-task-model.md). Independent offline guide ZIP packaging/import is documented in [independent guide ZIP usage](docs/independent-guide-zip.md); use its standalone versioned prompts, preserve accepted combined-guide Issue requests, and submit only under exact-package authorization or an active, applicable standing policy.
 For local ChatGPT relay packaging/import, read [relay usage](docs/chatgpt-relay.md).
 The adapter has offline tests and a verified live direct chapter import;
-the Issue #30 v2 round trip is verified; unattended policy-driven delivery
-of a subsequent Issue remains unverified.
+the Issue #30 v2 round trip and subsequent timed Issue #37 delivery and
+import were verified before retirement.
 Read the edition Markdown glossary when present.
 
 For local ZIP-based translation and whole-work guide exchange, read

@@ -1,5 +1,8 @@
 # Bounded model submission policy
 
+**Disabled on 2026-12-13.** The relay is retired. The approval and limits
+below document previous submissions. They do not authorize a restart.
+
 `model-submission-policy.json` is the owner-controlled gate for unattended
 delivery of new ZIPs to the existing ChatGPT relay. Delivery to the relay's
 watched `input/` folder is a model submission. PR #34 records the owner's

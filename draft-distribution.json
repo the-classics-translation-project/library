@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "enabled": true,
+  "enabled": false,
   "authorized_by": "hiroshi-manabe",
   "authorized_on": "2026-10-28",
   "repository": "the-classics-translation-project/library",

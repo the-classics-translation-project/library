@@ -1,5 +1,8 @@
 # Automatic Git distribution of imported drafts
 
+**Suspended on 2026-12-13.** The policy is disabled and the scheduled
+publisher is paused. The following describes the earlier workflow.
+
 The owner authorized a standing **public Git draft-distribution** policy on
 2026-10-28. Its machine-readable record is [`draft-distribution.json`](../draft-distribution.json).
 It covers validated guide and translation drafts derived from works whose saved

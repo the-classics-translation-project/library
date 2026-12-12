@@ -2,5 +2,7 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    # Project on hold. Remove this override to resume routine version updates.
+    open-pull-requests-limit: 0
     schedule:
       interval: monthly

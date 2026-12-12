@@ -28,7 +28,10 @@ model API keys are required for the repository. For browser inspection, serve
 `dist/` over localhost and test relevant interactions in a real browser.
 Fixtures built with `--demo` are not reader publications.
 
-## Existing GitHub workflows (already operational)
+## GitHub workflows during normal operation
+
+The project is on hold. See the [pause record](automation-roadmap.md)
+before enabling workflows or loading the source worker.
 
 - **Validate and build** runs on pushes/PRs.
 - **Deploy catalogue and workbench** publishes GitHub Pages from the
@@ -56,7 +59,7 @@ a per-user `launchd` helper. The template uses `RunAtLoad` and a 1800-second
 interval. Installation is an explicit, once-per-Mac owner action; cloning or
 building the repository does not enable model invocations.
 
-On the owner's Mac, the active LaunchAgent runs from a clean dedicated checkout
+On the owner's Mac, the disabled LaunchAgent points to a dedicated checkout
 at `~/Library/Application Support/CTP/source-worker/library`. A first attempt
 from a checkout under `~/Documents` failed with macOS `Operation not permitted`
 before the worker started; the job was removed and installed from Application

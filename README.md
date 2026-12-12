@@ -3,9 +3,9 @@
 Enjoyable public-domain classics, translated or modernized for contemporary
 readers. This is an informal, solo literary project with an evolving toolchain.
 
-**The GitHub repository and Pages site are live. There is no approved
-reader publication or actual translation yet.** See [STATUS.md](STATUS.md)
-for the verified current state.
+**The project is on hold as of 2026-12-13.** Automatic intake and site
+updates are paused. The ChatGPT relay has been retired. The existing Wells
+Japanese chapters are drafts. See [STATUS.md](STATUS.md) for the handoff.
 
 - [GitHub repository](https://github.com/the-classics-translation-project/library)
 - [Reader catalogue and site](https://the-classics-translation-project.github.io/library/)
@@ -47,7 +47,7 @@ See the
 [implementation brief](docs/local-source-automation.md) and
 [agent prompt](prompts/source-preparation.md).
 
-**A per-user LaunchAgent is installed for 30-minute source-work polls.** Its
+**The 30-minute source worker is disabled.** Its
 first scheduled tick found no pending work and made no model call. Gutenberg
 #36 (*The War of the Worlds*, Japanese target) and #41445 (*Frankenstein*,
 English candidate) both have validated source trees in the repository. A bounded
@@ -99,7 +99,12 @@ No blanket license has been selected for code or new editorial material.
 The repository is public, but that is not an authorization to distribute
 new translations or to submit anything to KDP.
 
-## Local translation through ChatGPT relay
+## Historical ZIP workflows
+
+The following commands document past exchanges and recovery. New submissions
+through the retired relay are suspended.
+
+### Local translation through ChatGPT relay
 
 Prepare a bounded ZIP with `./ctp relay-package`, then validate and save its returned
 result with `./ctp relay-import`. The adapter supports Markdown glossaries and

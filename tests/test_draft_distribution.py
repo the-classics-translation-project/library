@@ -20,13 +20,20 @@ def git(root, *args):
     return subprocess.check_output(['git', '-C', str(root), *args], text=True).strip()
 
 
+def enable_fixture_distribution(root):
+    # Exercise publication in the temporary repository regardless of the live switch.
+    policy = c.read_json(c.ROOT/'draft-distribution.json')
+    policy['enabled'] = True
+    c.write_json(root/'draft-distribution.json', policy)
+
+
 class DraftDistributionTests(unittest.TestCase):
     def setUp(self):
         self.fixture = coordinator_fixture.CoordinatorTests('test_status_is_read_only_and_idle_reconcile_calls_no_model')
         self.fixture.setUp()
         self.addCleanup(self.fixture.doCleanups)
         self.root = self.fixture.root
-        shutil.copy2(c.ROOT/'draft-distribution.json', self.root/'draft-distribution.json')
+        enable_fixture_distribution(self.root)
         self.fixture.init_git()
 
     def imported(self, **kwargs):
@@ -150,7 +157,7 @@ class DirectDraftDistributionTests(unittest.TestCase):
         self.root = self.fixture.root
         for name in ('catalog.json', 'guide-requests.json', 'translation-requests.json'):
             shutil.copy2(c.ROOT/name, self.root/name)
-        shutil.copy2(c.ROOT/'draft-distribution.json', self.root/'draft-distribution.json')
+        enable_fixture_distribution(self.root)
         for args in [('init', '-b', 'main'), ('config', 'user.name', 'Offline Fixture'),
                      ('config', 'user.email', 'fixture@example.invalid'),
                      ('add', '.'), ('commit', '-m', 'Initial fixture')]:

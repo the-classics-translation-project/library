@@ -2,6 +2,50 @@
 
 **Repository source of truth:** This document, [STATUS.md](../STATUS.md), [AGENTS.md](../AGENTS.md), and the implementation linked below. Update these in the **same PR as each meaningful automation change**. A chat transcript is not a progress ledger. Prefer verified observations and commit/PR links over impressions.
 
+## Project on hold and relay retired — 2026-12-13
+
+The owner paused the project indefinitely. Keep the archived ZIPs, relay
+ledger, private attempts and published draft history. Treat the prior rollout
+plans below as historical. No replacement model schedule has been installed.
+
+- **Mac.** Both Codex schedules, `ChatGPT ZIP relay` and
+  `Import completed Classics relay results`, were already paused. No job
+  was queued or in flight. All six Classics jobs were complete. The separate
+  `org.classics-translation-project.source-worker` was idle after 372 runs
+  with last exit code 0. It was disabled and unloaded. The launchd disabled
+  list confirms the override and the job is absent from the user domain.
+- **Repository.** Both policy files set `enabled` to `false`. The old
+  authorization details remain for audit. The publication tests explicitly
+  enable their temporary fixture policies independently of these switches.
+- **GitHub.** Catalogue refresh, Issue intake and Pages deployment were
+  disabled in Actions. Pause `check.yml` after the final PR checks and
+  verify all four workflow states. The site and existing Issues stay in place.
+  GitHub manages Dependabot separately, so the version update limit in
+  [its settings](../.github/dependabot.yml) is zero. Security alert settings
+  are unchanged.
+
+**Verification.** `./ctp validate`, `git diff --check` and all 41 tests in
+`python3 -m unittest tests.test_draft_distribution tests.test_relay_coordinator tests.test_guide_task_planner`
+passed locally. Both policy readers returned disabled. No live model job,
+draft publication, browser test or deployment was needed for the pause.
+The next monthly Dependabot run has not been observed.
+
+**Last translation.** The timed October 30 delivery of Issue #37 used one
+submission under the Wells policy. Relay job 39 completed and the coordinator
+imported it on October 31 JST. Its job and return hashes match the
+[receipt](../translation-results/issue-37.json) in
+[`1a6a904`](https://github.com/the-classics-translation-project/library/commit/1a6a9041013b0f864df9075cb2b95e36e63f1301).
+The previously pending trial needs no further pickup.
+
+**When work resumes**, check the current GitHub workflows and open requests
+before enabling any automation. Review Issues created during the pause before
+running intake, which reads all open requests. Remove the Dependabot limit
+only to resume version updates. The saved LaunchAgent runs immediately when
+loaded. Review its checkout and ledger first. Resuming interactive work does
+not reactivate the retired relay or either standing policy. Review the open
+[replay fix](https://github.com/the-classics-translation-project/library/pull/39)
+before retrying a historical missing-fields import.
+
 ## Accepted follow-up under bounded policy — 2026-10-30
 
 [Issue #37](https://github.com/the-classics-translation-project/library/issues/37)

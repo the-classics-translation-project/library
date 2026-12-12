@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "enabled": true,
+  "enabled": false,
   "policy_id": "wells-ja-after-issue-30",
   "authorized_by": "hiroshi-manabe",
   "authorization_note": "Owner requested activation of PR #34's bounded Wells Japanese translation policy in this chat on 2026-10-29 after exact Issue #30 unified-v2 import verification. Three new submissions maximum; one per run and one in flight; no automatic retry.",
